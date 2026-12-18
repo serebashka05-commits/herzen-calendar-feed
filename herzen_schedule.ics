@@ -310,21 +310,20 @@ DESCRIPTION:Скоро: Экзамен: Физическая геогра
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:90087c4a31e624bcca232b8b31ae357e3f3da9ff532b6640f965323b29066bde@herz
- en-calendar
-DTSTAMP:20261128T191948Z
-DTSTART:20270111T070000Z
-DTEND:20270111T080000Z
 SUMMARY:Консультация: Геоэкология
-DESCRIPTION:Тип: консультация\nПреподаватель:
-  доц. Зарина Лариса Михайловна\nАудитор
- ия: ауд. 9\, корпус 12 (Мойка 48)\nОбщее событ
- ие\nИсточник: https://guide.herzen.spb.ru/schedule/24666/by-da
- tes
+DTSTART:20270111T080000Z
+DTEND:20270111T090000Z
+DTSTAMP:20261218T215739Z
+UID:5276598c57b1506a44b86692d23a524e41c54ffd0d3ad5840677e115d8e5bed6@herze
+ n-calendar
+DESCRIPTION:Тип: консультация\nПреподаватель: 
+ доц. Зарина Лариса Михайловна\nАудитория
+ : ауд. 9\, корпус 12 (Мойка 48)\nОбщее событие\n
+ Источник: https://guide.herzen.spb.ru/schedule/24666/by-dates
 BEGIN:VALARM
-TRIGGER:-PT2H
 ACTION:DISPLAY
 DESCRIPTION:Скоро: Консультация: Геоэкология
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -382,5 +381,18 @@ ACTION:DISPLAY
 DESCRIPTION:Скоро: Экзамен: Экономическая и с
  оциальная география России
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Модуль "Воспитательная деятельност
+ ь". Производственная практика (стажерска
+ я)
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261218T215739Z
+UID:a5d3c6a34355758dbf2c1bdc1272e83602e7ecad275e2944b9197b8f8b1f9207@herze
+ n-practice
+DESCRIPTION:Руководители практики:\nИльинский
+  Сергей Валерьевич\nМахова Ирина Петровн
+ а
 END:VEVENT
 END:VCALENDAR
